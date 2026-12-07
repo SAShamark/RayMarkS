@@ -447,3 +447,27 @@ body.project-modal-open { overflow: hidden !important; }
 @media (max-width: 576px) {
   .page .xs\:fixed { position: relative; top: auto; right: auto; left: auto; }
 }
+
+/* Collapsible portfolio groups: collapsed = compact strip of small tiles, expanded = full cards. */
+.portfolio-section-heading[data-collapse-target] { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; align-items: end; }
+.portfolio-section-heading[data-collapse-target] p { grid-column: 1; }
+.portfolio-section-heading[data-collapse-target] h3 { grid-column: 1; }
+.portfolio-collapse-toggle {
+  grid-column: 2; grid-row: 1 / span 2; align-self: center;
+  width: 40px; height: 40px; border: 1px solid #3a3a3a; border-radius: 50%;
+  background: #202020; color: #ffb400; cursor: pointer; transition: border-color 180ms ease, transform 250ms ease;
+}
+.portfolio-collapse-toggle:hover, .portfolio-collapse-toggle:focus-visible { border-color: #ffb400; outline: none; }
+.portfolio-collapse-toggle[aria-expanded="true"] { transform: rotate(180deg); }
+.portfolio-section-heading--prototypes { margin-top: 58px; }
+.portfolio-showcase-grid--prototypes figure { aspect-ratio: 1; }
+.portfolio-showcase-grid.is-collapsed { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 12px; }
+.portfolio-showcase-grid.is-collapsed figure { aspect-ratio: 1; border-radius: 12px; }
+.portfolio-showcase-grid.is-collapsed figcaption { display: none; }
+@media (max-width: 575px) {
+  .portfolio-showcase-grid.is-collapsed { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+}
+.portfolio-showcase [hidden] { display: none !important; }
+.site-footer__credit { margin: 14px 0 0; color: #8a8a8a; font-size: 12px; }
+.site-footer__credit a { color: #b5b5b5; }
+.project-modal__video + .project-modal__video { margin-top: 14px; }

@@ -161,6 +161,15 @@
 
   // The source folders are curated in this exact sequence. Keep their numeric order
   // instead of sorting by filename, so every project tells the intended visual story.
+  details['Flame and Blame'] = ['Prototype', 'Firefighting prototype: evacuate residents, put out fires inside buildings and on the street, and pilot a fire-fighting mech.', { highlights: ['First-person firefighting', 'Resident evacuation tasks', 'Fire-fighting mech gameplay'], video: ['assets/img/prototypes/flame-and-blame/flame-and-blame-1.mp4', 'assets/img/prototypes/flame-and-blame/flame-and-blame-2.mp4'] }];
+  details['Raccoons Survival'] = ['Prototype', 'Top-down survival shooter prototype with enemy waves, auto-attacks, upgrades and a defended base.', { highlights: ['Wave-based combat', 'Level-up upgrades', 'Mobile controls'], video: ['assets/img/prototypes/raccoons-survival/raccoons-survival.mp4'] }];
+  details['Crimson Planet'] = ['Prototype', 'Third-person sci-fi exploration prototype on an alien night planet with a mysterious base.', { highlights: ['Third-person exploration', 'Alien night environment', 'Atmospheric sci-fi scene'], video: ['assets/img/prototypes/crimson-planet/crimson-planet.mp4'] }];
+  details['VR Lab'] = ['Prototype', 'Virtual-reality laboratory prototype with hand interaction and multi-participant guidance.', { highlights: ['VR hand interaction', 'Science-lab environment', 'Multi-participant setup'], video: ['assets/img/prototypes/vr-lab/vr-lab.mp4'] }];
+  details['Zombie Road'] = ['Prototype', 'Mobile arcade prototype: drive an armed truck through a canyon full of zombies.', { highlights: ['Vehicle shooter gameplay', 'Level progress bar', 'Coin rewards'], video: ['assets/img/prototypes/zombie-road/zombie-road.mp4'] }];
+  details['Tavern Hidden Objects'] = ['Prototype', 'Hidden-object prototype with anime-style story dialogues and a fantasy tavern scene.', { highlights: ['Hidden-object search', 'Visual-novel dialogues', 'Localized UI'], video: ['assets/img/prototypes/tavern-hidden-objects/tavern-hidden-objects.mp4'] }];
+  details['Card Armies'] = ['Prototype', 'Casual strategy prototype: build barracks with cards, gather an army and capture enemy territory.', { highlights: ['Card-based building', 'Army control', 'Territory capture'], video: ['assets/img/prototypes/card-armies/card-armies.mp4'] }];
+  details['Village Walk'] = ['Prototype', 'Environment prototype of a cozy stylized village with a market, houses and a water tower.', { highlights: ['Stylized environment', 'Village exploration', 'Level art showcase'], video: ['assets/img/prototypes/village-walk/village-walk.mp4'] }];
+
   var curatedGalleryOrder = {
     'Arrow Gallery: Art Puzzle': ['arrows', '1.png|2.jpg|3.jpg|4.jpg|5.jpg|6.jpg|7.jpg|8.png|9.png|10.png|11.png|12.png|13.png|14.png|15.png|16.png'],
     'Word Keeper: Learn Vocabulary': ['wordkeeper', '0.png|1.png|2.png|3.png|4.png|5.png|6.png|7.png|8.png'],
@@ -358,8 +367,12 @@
       video.className = 'project-modal__video';
       video.controls = true;
       video.preload = 'metadata';
-      video.src = projectExtra.video;
-      videoSection.append(videoHeading, video);
+      videoSection.append(videoHeading);
+      [].concat(projectExtra.video).forEach(function (source, index) {
+        var clip = index ? video.cloneNode() : video;
+        clip.src = source;
+        videoSection.append(clip);
+      });
       extra.append(videoSection);
     }
     if (projectExtra.gallery && projectExtra.gallery.length) {

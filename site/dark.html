@@ -597,11 +597,11 @@
                <!-- Section Title Ends -->
                <!-- Portfolio Items Starts -->
                   <div class="portfolio-showcase xl:max-w-1140 custom-md-3:max-w-[calc(100%-195px)] lg:max-w-960 md:max-w-720 sm:max-w-540 xs:max-w-full mx-auto px-15 xs:px-25 pb-60 xs:pt-80 xs:pb-30">
-                     <div class="portfolio-section-heading">
+                     <div class="portfolio-section-heading" data-collapse-target="games">
                         <p>Original games</p>
-                        <h3>RayMarkS Games</h3>
+                        <h3>RayMarkS Games</h3><button type="button" class="portfolio-collapse-toggle" aria-expanded="false" aria-label="Expand section"><i class="fa fa-chevron-down" aria-hidden="true"></i></button>
                      </div>
-                     <div class="portfolio-showcase-grid portfolio-showcase-grid--games">
+                     <div class="portfolio-showcase-grid portfolio-showcase-grid--games is-collapsed" id="portfolio-grid-games">
                         <figure><img src="assets/img/projects/arrows/Avatar.png" alt="Arrow Gallery: Art Puzzle game avatar"><figcaption>Arrow Gallery: Art Puzzle</figcaption></figure>
                         <figure><img src="assets/img/projects/wordkeeper/Avatar.png" alt="Word Keeper: Learn Vocabulary game avatar"><figcaption>Word Keeper: Learn Vocabulary</figcaption></figure>
                         <figure><img src="assets/img/projects/slimes-kingdom-20/images/Avatar.png" alt="Slimes Kingdom 2.0 game avatar"><figcaption>Slimes Kingdom 2.0</figcaption></figure>
@@ -612,11 +612,11 @@
                         <figure><img src="assets/img/projects/flappy-virus/Avatar.png" alt="Flappy Virus game avatar"><figcaption>Flappy Virus</figcaption></figure>
                         <figure><img src="assets/img/projects/fugitive-bombs/Avatar.png" alt="Fugitive Bombs game avatar"><figcaption>Fugitive Bombs</figcaption></figure>
                      </div>
-                     <div class="portfolio-section-heading portfolio-section-heading--secondary">
+                     <div class="portfolio-section-heading portfolio-section-heading--secondary" data-collapse-target="collaborations">
                         <p>Commercial &amp; team work</p>
-                        <h3>Selected Collaborations</h3>
+                        <h3>Selected Collaborations</h3><button type="button" class="portfolio-collapse-toggle" aria-expanded="false" aria-label="Expand section"><i class="fa fa-chevron-down" aria-hidden="true"></i></button>
                      </div>
-                     <div class="portfolio-showcase-grid portfolio-showcase-grid--collaborations">
+                     <div class="portfolio-showcase-grid portfolio-showcase-grid--collaborations is-collapsed" id="portfolio-grid-collaborations">
                         <figure><img src="assets/img/projects/drill-chill-idle-miner-tycoon/avatar.webp" alt="Drill and Chill Idle Miner Tycoon project avatar"><figcaption>Drill&amp;Chill Idle Miner Tycoon</figcaption></figure>
                         <figure><img src="assets/img/projects/pikamoon/images/Avatar.png" alt="Pikamoon project avatar"><figcaption>Pikamoon</figcaption></figure>
                         <figure><img src="assets/img/projects/castle-clash-tower-defense/images/Avatar.jpg" alt="Castle Clash project avatar"><figcaption>Castle Clash: Tower Defense</figcaption></figure>
@@ -624,6 +624,20 @@
                         <figure><img src="assets/img/projects/knight-with-tactics/images/Avatar.jpg" alt="Knight with Tactics project avatar"><figcaption>Knight with Tactics</figcaption></figure>
                         <figure><img src="assets/img/projects/beach-ball/images/Avatar.jpg" alt="Beach Ball project avatar"><figcaption>Beach Ball</figcaption></figure>
                         <figure><img src="assets/img/projects/the-matrix/images/Avatar.png" alt="The Matrix project avatar"><figcaption>The Matrix</figcaption></figure>
+                     </div>
+                     <div class="portfolio-section-heading portfolio-section-heading--prototypes" data-collapse-target="prototypes">
+                        <p>Experiments &amp; work-in-progress</p>
+                        <h3>Prototypes</h3><button type="button" class="portfolio-collapse-toggle" aria-expanded="false" aria-label="Expand section"><i class="fa fa-chevron-down" aria-hidden="true"></i></button>
+                     </div>
+                     <div class="portfolio-showcase-grid portfolio-showcase-grid--prototypes is-collapsed" id="portfolio-grid-prototypes">
+                        <figure><img src="assets/img/prototypes/flame-and-blame/avatar.jpg" alt="Flame and Blame prototype preview"><figcaption>Flame and Blame</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/raccoons-survival/avatar.jpg" alt="Raccoons Survival prototype preview"><figcaption>Raccoons Survival</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/crimson-planet/avatar.jpg" alt="Crimson Planet prototype preview"><figcaption>Crimson Planet</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/vr-lab/avatar.jpg" alt="VR Lab prototype preview"><figcaption>VR Lab</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/zombie-road/avatar.jpg" alt="Zombie Road prototype preview"><figcaption>Zombie Road</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/tavern-hidden-objects/avatar.jpg" alt="Tavern Hidden Objects prototype preview"><figcaption>Tavern Hidden Objects</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/card-armies/avatar.jpg" alt="Card Armies prototype preview"><figcaption>Card Armies</figcaption></figure>
+                        <figure><img src="assets/img/prototypes/village-walk/avatar.jpg" alt="Village Walk prototype preview"><figcaption>Village Walk</figcaption></figure>
                      </div>
                </div>
                <div class="hidden">
@@ -1256,6 +1270,7 @@
             </section>
          </div>
          <div class="site-footer__bottom"><span>© <span id="footer-year">2026</span> Ray MarkS Studio. All rights reserved.</span><a href="#privacy">Privacy Center</a></div>
+         <p class="site-footer__credit">Prototype video music by Kevin MacLeod (<a href="https://incompetech.com" target="_blank" rel="noopener">incompetech.com</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
       </footer>
       <!-- Project modal starts -->
       <div class="project-modal" id="project-modal" hidden>
@@ -1294,6 +1309,7 @@
       <script src="assets/js/language-switcher.js"></script>
       <script src="assets/js/contact-form.js"></script>
       <script src="assets/js/project-modal.js"></script>
+      <script src="assets/js/portfolio-collapse.js"></script>
       <script src="assets/js/privacy-center.js"></script>
       <script src="assets/js/custom.js"></script>
    </body>
