@@ -240,7 +240,12 @@
     dialog.scrollTop = progress * (dialog.scrollHeight - dialog.clientHeight);
   }
 
+  function stopModalMedia() {
+    extra.querySelectorAll('video').forEach(function (clip) { clip.pause(); });
+  }
+
   function closeModal() {
+    stopModalMedia();
     modal.hidden = true;
     document.body.classList.remove('project-modal-open');
     if (lastFocusedElement) lastFocusedElement.focus();
@@ -276,6 +281,7 @@
       youtubeLink.removeAttribute('href');
       youtubeLink.hidden = true;
     }
+    stopModalMedia();
     extra.replaceChildren();
     renderExtra(projectDetails[2], projectTitle);
     dialog.scrollTop = 0;

@@ -242,7 +242,7 @@ body.project-modal-open { overflow: hidden !important; }
 .project-modal__summary > p:last-child { max-width: 760px; margin: 0; font-size: 18px; line-height: 1.75; }
 .project-modal__content > p { margin: 0; font-size: 16px; line-height: 1.8; }
 .project-modal__note { margin-top: 28px !important; padding-top: 22px; border-top: 1px solid #3a3a3a; color: #aaa; font-size: 13px !important; }
-.project-modal__close { position: absolute; z-index: 2; top: 14px; right: 14px; display: grid; width: 42px; height: 42px; place-items: center; border: 0; border-radius: 50%; background: #ffb400; color: #fff; font-size: 19px; cursor: pointer; }
+.project-modal__close { position: sticky; float: right; z-index: 4; top: 14px; margin: 14px 14px -56px 0; display: grid; width: 42px; height: 42px; place-items: center; border: 0; border-radius: 50%; background: #ffb400; color: #fff; font-size: 19px; cursor: pointer; }
 .project-modal__close:hover { background: #fff; color: #1d1d1d; }
 .project-modal__switch { position: fixed; z-index: 3; top: 50%; display: grid; width: 48px; height: 120px; place-items: center; border: 0; border-radius: 0; background: transparent; color: #ffb400; font-size: 36px; cursor: pointer; transform: translateY(-50%); transition: color 180ms ease; }
 .project-modal__switch:hover { color: #fff; }
